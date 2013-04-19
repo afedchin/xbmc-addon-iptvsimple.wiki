@@ -1,1 +1,0 @@
-Welcome to the xbmc-addon-iptvsimple wiki!
