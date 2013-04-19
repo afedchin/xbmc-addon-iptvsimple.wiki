@@ -1,4 +1,5 @@
-**pvr.iptvsimple** is a PVR add-on for XBMC. It add support for Live TV watching and EPG TV Guide through IPTV provided by the Internet providers in exUSSR countries.
+### Summary
+The **pvr.iptvsimple** is a PVR add-on for XBMC. It add support for Live TV watching and EPG TV Guide through IPTV provided by the Internet providers in exUSSR countries.
 
 ***
 ### Autor
@@ -10,6 +11,9 @@ Based on: XBMC PVR Demo Add-on by [Pulse-Eight](http://www.pulse-eight.com/)
 ### License
 This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version. See the file COPYING for more information.
 
+***
+### Disclaimer
+This is unstable software! The authors are in no way responsible for failed playings, incorrect EPG times, wasted hours, or any other undesirable effects.
 ***
 
 ### Download
