@@ -3,7 +3,7 @@ The **pvr.iptvsimple** is a PVR add-on for XBMC. It add support for Live TV watc
 
 ***
 ### Autor
-Written by: Anton Fedchin. [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=UKGKDGLBRSHL8&lc=RU&item_name=PVR%20IPTV%20Simple%20Add%2don%20for%20XBMC&item_number=pvr%2eiptvsimple&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donate_SM%2egif%3aNonHosted)
+Written by: Anton Fedchin.
 
 Based on: XBMC PVR Demo Add-on by [Pulse-Eight](http://www.pulse-eight.com/)
 
